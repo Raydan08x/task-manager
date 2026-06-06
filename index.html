@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <h1>Task Manager</h1>
+
+    <div id="task-form">
+        <input type="text" id="task-input" placeholder="Ingresa una nueva tarea">
+
+        <select id="select-category">
+            <option value="trabajo">Trabajo</option>
+            <option value="estudio">Estudio</option>
+            <option value="personal">Personal</option>
+            <option value="urgente">Urgente</option>
+            <option value="otra">Otra...</option>
+        </select>
+
+        <input
+            type="text"
+            id="other-category-input"
+            placeholder="Escribe otra categoría"
+            style="display: none;"
+        >
+
+        <button id="add-task-btn" onclick="taskManager.agregarTarea()">Add Task</button>
+
+        <span id="mensaje-error"></span>
+    </div>
+
+    <p>
+        <span id="completed-count">0</span> de
+        <span id="total-count">0</span> tareas completadas
+    </p>
+
+    <div id="task-list"></div>
+
+    <script src="funciones.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>

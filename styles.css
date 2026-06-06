@@ -1,0 +1,70 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+}
+
+#task-form {
+    background-color: #f4f4f4;
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+
+    display: grid;
+    grid-template-columns: 1fr 180px 120px;
+    gap: 10px;
+}
+
+#task-input, #select-category, #other-category-input {
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+}
+
+#other-category-input {
+    grid-column: 1 / 4;
+}
+
+#mensaje-error {
+    grid-column: 1 / 4;
+    color: red;
+}
+
+p {
+    text-align: center;
+}
+
+#task-list {
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+.tarjeta-tarea {
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.acciones-tarea {
+    display: flex;
+    gap: 8px;
+}
+
+.tarea-hecha {
+    text-decoration: line-through;
+    background-color: #e6ffe6;
+}
+
+.tarea-urgente {
+    border: 2px solid red;
+    background-color: #ffe6e6;
+}
